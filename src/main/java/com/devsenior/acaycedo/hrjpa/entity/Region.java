@@ -14,7 +14,7 @@ import lombok.Data;
 public class Region {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "regions_id")
+    @Column(name = "region_id")
     private Integer id;
 
     @Column(name = "region_name", length = 25)

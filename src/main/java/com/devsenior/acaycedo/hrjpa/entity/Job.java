@@ -22,10 +22,10 @@ public class Job {
     @Column(name = "job_title", length = 35, nullable = false)
     private String name;
 
-    @Column(name = "min_salary", precision = 8, scale = 2)
+    @Column(name = "min_salary")
     private Double minSalary;
 
-    @Column(name = "max_salary", precision = 8, scale = 2)
+    @Column(name = "max_salary")
     private Double maxSalary;
     
 }

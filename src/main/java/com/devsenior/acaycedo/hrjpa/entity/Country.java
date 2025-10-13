@@ -3,8 +3,7 @@ package com.devsenior.acaycedo.hrjpa.entity;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
+
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
@@ -13,14 +12,14 @@ import lombok.Data;
 
 
 //La Clase no va en plural
-@Data
+
 @Entity
+@Data
 @Table(name = "countries")
 public class Country {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "country_id", length = 2)
-    private Integer id;
+    private String id;
 
     @Column(name = "country_name", length = 40)
     private String name;

@@ -37,7 +37,7 @@ public class Employee {
     @JoinColumn(name = "job_id", referencedColumnName = "job_id", nullable = false) 
     private Job job;
 
-    @Column(precision = 8, scale = 2, nullable = false)
+    @Column( nullable = false)
     private Double salary;
     @ManyToOne(cascade = CascadeType.ALL)
     @JoinColumn(name = "manager_id", referencedColumnName = "employee_id")
