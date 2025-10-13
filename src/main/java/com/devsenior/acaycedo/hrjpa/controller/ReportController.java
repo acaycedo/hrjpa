@@ -4,6 +4,7 @@ import java.util.List;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.devsenior.acaycedo.hrjpa.entity.Employee;
@@ -22,5 +23,10 @@ public class ReportController {
     @GetMapping("/employees")
     public List<Employee> getAllEmployees(){
         return reportService.getAllEmployees();
+    }
+
+    @GetMapping("/employees/department")
+    public List<Employee> getEmployeesByDepartment(@RequestParam String department){
+        return reportService.getEmployeesByDepartment(department);
     }
 }

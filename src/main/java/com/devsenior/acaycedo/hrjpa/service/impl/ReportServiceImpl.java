@@ -20,4 +20,10 @@ public class ReportServiceImpl implements ReportService{
         return employeeRepository.findAll();
     
     }
+
+
+    @Override
+    public List<Employee> getEmployeesByDepartment(String department) {
+        return employeeRepository.findAllByDepartmentId(Integer.valueOf(department));
+    }
 }

@@ -7,5 +7,7 @@ import com.devsenior.acaycedo.hrjpa.entity.Employee;
 public interface ReportService {
 
     List<Employee> getAllEmployees();
+
+    List<Employee> getEmployeesByDepartment(String department);
     
 }
