@@ -1,3 +1,5 @@
 GET http://localhost:8080/api/hrjpa/reports/employees
 ###
 GET http://localhost:8080/api/hrjpa/reports/employees/department?department=8
+###
+GET http://localhost:8080/api/hrjpa/reports/employees/country?id=CA

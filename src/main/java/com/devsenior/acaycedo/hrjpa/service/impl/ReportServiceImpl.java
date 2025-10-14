@@ -26,4 +26,9 @@ public class ReportServiceImpl implements ReportService{
     public List<Employee> getEmployeesByDepartment(String department) {
         return employeeRepository.findAllByDepartmentId(Integer.valueOf(department));
     }
+
+    @Override
+    public List<Employee> getEmployeesByCountry(String countryId) {
+        return employeeRepository.findAllByCoutryId(countryId);
+    }
 }

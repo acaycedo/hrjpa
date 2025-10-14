@@ -29,4 +29,9 @@ public class ReportController {
     public List<Employee> getEmployeesByDepartment(@RequestParam String department){
         return reportService.getEmployeesByDepartment(department);
     }
+
+    @GetMapping("/employees/country")
+    public List<Employee> getEmployeesByCountry(@RequestParam String id){
+        return reportService.getEmployeesByCountry(id);
+    }
 }
